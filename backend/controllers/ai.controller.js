@@ -53,7 +53,7 @@ ${topCandidates
 Respond with a JSON object containing keys: topCandidates, explanation, interviewQuestions. Each top candidate object should include name, email, ranking, matchScore, and a short justification. Limit to 5 candidates.`;
 
   const response = await axios.post(
-    'https://openrouter.ai/v1/chat/completions',
+    'https://openrouter.ai/api/v1/chat/completions',
     {
       model: 'openai/gpt-5.2',
       messages: [
